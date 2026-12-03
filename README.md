@@ -354,6 +354,7 @@ except AppError as e:
 
 - 📘 [Официальный туториал Python (RU)](https://docs.python.org/3/tutorial/index.html).
 - 📘 [pythontutor.ru](https://pythontutor.ru/) — учебник + задачи на русском.
+- 📘 [PROкод: курс по Python для начинающих](https://stepik.org/course/223120) — основы языка, теория и практические задания на русском (Stepik, бесплатно).
 - 📘 [Real Python — Python Basics](https://realpython.com/tutorials/basics/).
 - 📘 [Automate the Boring Stuff (free online)](https://automatetheboringstuff.com/).
 - 🎮 [CheckiO](https://checkio.org/) — задачи в виде игры.
@@ -503,6 +504,7 @@ if (m := re.search(r"\d+", text)):
 ### 📚 Бесплатные ресурсы этапа 2
 
 - 📘 [Python Cookbook (Beazley)](https://github.com/dabeaz/python-cookbook) — рецепты.
+- 📘 [PROкод: продвинутый курс по Python](https://stepik.org/course/225142) — функции, декораторы, структуры данных, исключения и работа с файлами (Stepik, бесплатно).
 - 📘 [itertools recipes (official)](https://docs.python.org/3/library/itertools.html#itertools-recipes).
 - 📝 [Trey Hunner blog](https://treyhunner.com/blog/) — лучшее об идиомах.
 - 🎥 [mCoding YouTube](https://www.youtube.com/@mCoding).
@@ -1568,6 +1570,7 @@ async def rate_limited(redis, user_id: str, limit: int = 100) -> bool:
 - 🎥 [ArjanCodes — FastAPI series](https://www.youtube.com/@ArjanCodes/search?query=fastapi).
 - 📝 [TestDriven.io blog](https://testdriven.io/blog/) — много бесплатных туториалов.
 - 📘 [MDN HTTP docs](https://developer.mozilla.org/en-US/docs/Web/HTTP).
+- 📘 [PROкод: HTTP и REST API на Python для начинающих](https://stepik.org/course/300030) — введение в HTTP и работу с REST API на Python (Stepik, бесплатно).
 - 📘 [Awesome FastAPI](https://github.com/mjhea0/awesome-fastapi).
 - 💬 [t.me/pythonl](https://t.me/pythonl) — разборы новых web-фич.
 
